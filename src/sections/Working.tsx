@@ -47,7 +47,7 @@ export default function Working() {
           index="06"
           eyebrow="Working together"
           title="What it costs, and how it runs."
-          lead="Most developer sites make you email to find out whether you are even in the right range. Here it is up front."
+          lead="Know what to expect before you reach out. Here’s how I price projects and work with clients."
         />
 
         <div className="grid lg:grid-cols-3">
